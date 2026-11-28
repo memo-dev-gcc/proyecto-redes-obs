@@ -1,0 +1,9 @@
+obs
+test_obs
+chat_tcp
+experimento
+*.exe
+*.o
+recibidos/
+prueba_recibidos/
+experimento_recibidos/
